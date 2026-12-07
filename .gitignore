@@ -1,2 +1,8 @@
 .ipynb_checkpoints
 /__pycache__
+data.h5
+example.hdf5
+data5/magic04.names
+data5/magic04.data
+data5/data_000637.txt
+data5/data_000637.dat
